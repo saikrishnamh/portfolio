@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
-            VALUE "FileDescription", "port" "\0"
+            VALUE "FileDescription", "saikrishna_portfolio" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "port" "\0"
+            VALUE "InternalName", "saikrishna_portfolio" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.example. All rights reserved." "\0"
-            VALUE "OriginalFilename", "port.exe" "\0"
-            VALUE "ProductName", "port" "\0"
+            VALUE "OriginalFilename", "saikrishna_portfolio.exe" "\0"
+            VALUE "ProductName", "saikrishna_portfolio" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
